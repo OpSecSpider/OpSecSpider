@@ -123,12 +123,12 @@
 
 <!-- Projects -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+ls+.%2Fprojects" alt="root@opsecspider:~# ls ./projects">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+ls+.%2Fmy-projects" alt="root@opsecspider:~# ls ./my-projects">
 </p>
 
 ### [ChainRecon](https://github.com/OpSecSpider/ChainRecon)
 
-Self-hosted blockchain tracing & attribution tool with a web graph UI.
+A self-hosted blockchain tracing & attribution tool with a web graph UI — built and maintained by me.
 
 - ⛓️ **Chains:** BTC · ETH · Tron · XRP · BCH · LTC · 20+ EVM networks
 - 🌉 **Cross-chain:** THORChain · MAYAChain · Chainflip · Axelar
@@ -144,9 +144,9 @@ Self-hosted blockchain tracing & attribution tool with a web graph UI.
 
 <!-- Guide -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fguide.md" alt="root@opsecspider:~# cat ./guide.md">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fmy-guide.md" alt="root@opsecspider:~# cat ./my-guide.md">
 </p>
 
 ### [Blockchain | OSINT Investigation Resources](https://github.com/OpSecSpider/Blockchain-OSINT-Investigation-Resources)
 
-A curated list of tools, explorers, datasets and techniques for blockchain investigations and OSINT.
+My curated list of tools, explorers, datasets and techniques for blockchain investigations and OSINT.
