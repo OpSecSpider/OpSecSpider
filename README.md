@@ -82,7 +82,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications"></td>
+    <td colspan="2" align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications"></td>
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
