@@ -25,56 +25,56 @@
 <!-- Skills and Tools -->
 <table align="center">
   <tr>
-    <td align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30" alt="Skills gif"><br><sub><b>Investigation</b></sub></td>
+    <td align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="44" alt="Skills gif"><br><b>Investigation</b></td>
     <td>
-      <img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="40" alt="Chainalysis" title="Chainalysis" />
-      <img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="40" alt="TRM Labs" title="TRM Labs" />
-      <img src="https://github.com/user-attachments/assets/91fd7746-70be-4ac9-9e72-12350ca349e9" height="40" alt="Arkham" title="Arkham" />
-      <img src="https://www.google.com/s2/favicons?domain=elliptic.co&sz=128" height="40" alt="Elliptic" title="Elliptic" />
-      <img src="https://www.google.com/s2/favicons?domain=crystalintelligence.com&sz=128" height="40" alt="Crystal" title="Crystal Intelligence" />
-      <img src="https://www.google.com/s2/favicons?domain=breadcrumbs.app&sz=128" height="40" alt="Breadcrumbs" title="Breadcrumbs" />
-      <img src="https://www.google.com/s2/favicons?domain=metasleuth.io&sz=128" height="40" alt="MetaSleuth" title="MetaSleuth" />
-      <img src="https://www.google.com/s2/favicons?domain=nansen.ai&sz=128" height="40" alt="Nansen" title="Nansen" />
-      <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="40" alt="Dune" title="Dune" />
+      <img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="56" alt="Chainalysis" title="Chainalysis" />
+      <img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="56" alt="TRM Labs" title="TRM Labs" />
+      <img src="https://github.com/user-attachments/assets/91fd7746-70be-4ac9-9e72-12350ca349e9" height="56" alt="Arkham" title="Arkham" />
+      <img src="https://www.google.com/s2/favicons?domain=elliptic.co&sz=128" height="56" alt="Elliptic" title="Elliptic" />
+      <img src="https://www.google.com/s2/favicons?domain=crystalintelligence.com&sz=128" height="56" alt="Crystal" title="Crystal Intelligence" />
+      <img src="https://www.google.com/s2/favicons?domain=breadcrumbs.app&sz=128" height="56" alt="Breadcrumbs" title="Breadcrumbs" />
+      <img src="https://www.google.com/s2/favicons?domain=metasleuth.io&sz=128" height="56" alt="MetaSleuth" title="MetaSleuth" />
+      <img src="https://www.google.com/s2/favicons?domain=nansen.ai&sz=128" height="56" alt="Nansen" title="Nansen" />
+      <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="56" alt="Dune" title="Dune" />
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="30" alt="Explorers gif"><br><sub><b>Explorers</b></sub></td>
+    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="44" alt="Explorers gif"><br><b>Explorers</b></td>
     <td>
-      <img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="40" alt="Etherscan" title="Etherscan" />
-      <img src="https://github.com/user-attachments/assets/205fd73f-5db6-43f9-be99-90fc1828c98e" height="40" alt="Tronscan" title="Tronscan" />
-      <img src="https://github.com/user-attachments/assets/ca93564a-a46d-4e7c-9cb8-dbb48cdbaca0" height="40" alt="BscScan" title="BscScan" />
-      <img src="https://www.google.com/s2/favicons?domain=mempool.space&sz=128" height="40" alt="mempool.space" title="mempool.space" />
-      <img src="https://www.google.com/s2/favicons?domain=blockchair.com&sz=128" height="40" alt="Blockchair" title="Blockchair" />
-      <img src="https://www.google.com/s2/favicons?domain=solscan.io&sz=128" height="40" alt="Solscan" title="Solscan" />
-      <img src="https://www.google.com/s2/favicons?domain=oklink.com&sz=128" height="40" alt="OKLink" title="OKLink" />
-      <img src="https://www.google.com/s2/favicons?domain=debank.com&sz=128" height="40" alt="DeBank" title="DeBank" />
+      <img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="56" alt="Etherscan" title="Etherscan" />
+      <img src="https://github.com/user-attachments/assets/205fd73f-5db6-43f9-be99-90fc1828c98e" height="56" alt="Tronscan" title="Tronscan" />
+      <img src="https://github.com/user-attachments/assets/ca93564a-a46d-4e7c-9cb8-dbb48cdbaca0" height="56" alt="BscScan" title="BscScan" />
+      <img src="https://www.google.com/s2/favicons?domain=mempool.space&sz=128" height="56" alt="mempool.space" title="mempool.space" />
+      <img src="https://www.google.com/s2/favicons?domain=blockchair.com&sz=128" height="56" alt="Blockchair" title="Blockchair" />
+      <img src="https://www.google.com/s2/favicons?domain=solscan.io&sz=128" height="56" alt="Solscan" title="Solscan" />
+      <img src="https://www.google.com/s2/favicons?domain=oklink.com&sz=128" height="56" alt="OKLink" title="OKLink" />
+      <img src="https://www.google.com/s2/favicons?domain=debank.com&sz=128" height="56" alt="DeBank" title="DeBank" />
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="30" alt="OSINT gif"><br><sub><b>OSINT</b></sub></td>
+    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="44" alt="OSINT gif"><br><b>OSINT</b></td>
     <td>
-      <img src="https://github.com/user-attachments/assets/0b4dbdd0-d2b6-4275-9b99-84af7f3ed600" height="40" alt="Recon" title="Recon" />
-      <img src="https://github.com/user-attachments/assets/4d44caef-0d10-430a-8d95-3b539b058dc4" height="40" alt="Holehe" title="Holehe" />
-      <img src="https://github.com/user-attachments/assets/39675b2b-d211-433b-b738-bcb5f3079c72" height="40" alt="SpiderFoot" title="SpiderFoot" />
-      <img src="https://github.com/user-attachments/assets/f32fd43e-f775-4a10-9a9a-0be7961c6cdd" height="40" alt="OSINT Industries" title="OSINT Industries" />
-      <img src="https://github.com/user-attachments/assets/89ff8edb-0133-489c-b173-86e78d1a569f" height="40" alt="DarkOwl" title="DarkOwl" />
-      <img src="https://www.google.com/s2/favicons?domain=maltego.com&sz=128" height="40" alt="Maltego" title="Maltego" />
-      <img src="https://www.google.com/s2/favicons?domain=shodan.io&sz=128" height="40" alt="Shodan" title="Shodan" />
+      <img src="https://github.com/user-attachments/assets/0b4dbdd0-d2b6-4275-9b99-84af7f3ed600" height="56" alt="Recon" title="Recon" />
+      <img src="https://github.com/user-attachments/assets/4d44caef-0d10-430a-8d95-3b539b058dc4" height="56" alt="Holehe" title="Holehe" />
+      <img src="https://github.com/user-attachments/assets/39675b2b-d211-433b-b738-bcb5f3079c72" height="56" alt="SpiderFoot" title="SpiderFoot" />
+      <img src="https://github.com/user-attachments/assets/f32fd43e-f775-4a10-9a9a-0be7961c6cdd" height="56" alt="OSINT Industries" title="OSINT Industries" />
+      <img src="https://github.com/user-attachments/assets/89ff8edb-0133-489c-b173-86e78d1a569f" height="56" alt="DarkOwl" title="DarkOwl" />
+      <img src="https://www.google.com/s2/favicons?domain=maltego.com&sz=128" height="56" alt="Maltego" title="Maltego" />
+      <img src="https://www.google.com/s2/favicons?domain=shodan.io&sz=128" height="56" alt="Shodan" title="Shodan" />
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="30" alt="Code gif"><br><sub><b>Code</b></sub></td>
+    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="44" alt="Code gif"><br><b>Code</b></td>
     <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" title="SQLite" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash" title="Bash" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40" alt="Postman" title="Postman" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" title="Git" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" title="Linux" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" title="VS Code" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="56" alt="Python" title="Python" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="56" alt="JavaScript" title="JavaScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="56" alt="SQLite" title="SQLite" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="56" alt="Bash" title="Bash" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="56" alt="Postman" title="Postman" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="56" alt="Docker" title="Docker" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="56" alt="Git" title="Git" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="56" alt="Linux" title="Linux" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="56" alt="VS Code" title="VS Code" />
     </td>
   </tr>
 </table>
