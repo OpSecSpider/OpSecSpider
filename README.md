@@ -13,7 +13,7 @@
 </p>
 
 <!-- Skills and Tools -->
-<table align="center" width="100%">
+<table align="center">
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
     <td>
@@ -81,14 +81,9 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="56" alt="VS Code" title="VS Code" />
     </td>
   </tr>
-</table>
-
-<!-- Certifications -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications">
-</p>
-
-<table align="center" width="100%">
+  <tr>
+    <td colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications"></td>
+  </tr>
   <tr>
     <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
     <td>
