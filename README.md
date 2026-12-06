@@ -1,16 +1,16 @@
 <!-- Welcome -->
 <h2 align="center">01001000 01101001</h2>
 
-<!-- Typing Text -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+trace+funds+--cross-chain;root%40opsecspider%3A~%23+demix+--coinjoin+--tornado;root%40opsecspider%3A~%23+osint+%26%26+opsec;root%40opsecspider%3A~%23+.%2Fexplore+web3-security;root%40opsecspider%3A~%23+blockchain+doesn%27t+forget_" alt="root@opsecspider:~# trace funds --cross-chain">
-</p>
+<!-- Intro -->
+```
+root@opsecspider:~# trace funds --cross-chain
+root@opsecspider:~# demix --coinjoin --tornado
+root@opsecspider:~# osint && opsec
+root@opsecspider:~# ./explore web3-security
+root@opsecspider:~# blockchain doesn't forget_
+```
 
-<p align="center"><img src="https://github.com/user-attachments/assets/f133dfd6-f869-4804-a500-0cec6836dc3b" width="700" alt="Eye"/></p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+ls+.%2Fskills-and-tools" alt="root@opsecspider:~# ls ./skills-and-tools">
-</p>
+### `root@opsecspider:~# ls ./skills-and-tools`
 
 <!-- Skills and Tools -->
 <table align="center">
@@ -82,7 +82,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications"></td>
+    <td colspan="2"><h3><code>root@opsecspider:~# cat ./certifications</code></h3></td>
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
@@ -119,12 +119,8 @@
   </tr>
 </table>
 
-<p align="center"><img src="https://github.com/user-attachments/assets/4f660c7b-af9f-4646-9392-42ddeacdc537" width="1000" alt="matrix-rain-gif"/></p>
-
 <!-- Projects -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+ls+.%2Fmy-projects" alt="root@opsecspider:~# ls ./my-projects">
-</p>
+### `root@opsecspider:~# ls ./my-projects`
 
 ### [ChainRecon](https://github.com/OpSecSpider/ChainRecon)
 
@@ -143,9 +139,7 @@ A self-hosted blockchain tracing & attribution tool with a web graph UI — buil
 </p>
 
 <!-- Guide -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fmy-guide.md" alt="root@opsecspider:~# cat ./my-guide.md">
-</p>
+### `root@opsecspider:~# cat ./my-guide.md`
 
 ### [Blockchain | OSINT Investigation Resources](https://github.com/OpSecSpider/Blockchain-OSINT-Investigation-Resources)
 
