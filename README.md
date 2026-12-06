@@ -3,7 +3,7 @@
 
 <!-- Typing Text -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=ROBOT&duration=2500&size=20&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+I'm+a+Blockchain+Investigator;%3E+Following+the+money+across+chains" alt="I'm a Blockchain Investigator">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+trace+funds+--cross-chain;root%40opsecspider%3A~%23+demix+--coinjoin+--tornado;root%40opsecspider%3A~%23+osint+%26%26+opsec;root%40opsecspider%3A~%23+.%2Fexplore+web3-security;root%40opsecspider%3A~%23+blockchain+doesn%27t+forget_" alt="root@opsecspider:~# trace funds --cross-chain">
 </p>
 
 <p align="center"><img src="https://github.com/user-attachments/assets/f133dfd6-f869-4804-a500-0cec6836dc3b" width="700" alt="Eye"/></p>
