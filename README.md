@@ -137,6 +137,7 @@ Investigations I traced with ChainRecon. One repository per case: a full report,
 | Case | Chains | What it shows |
 |---|---|---|
 | [**$2.84M BSC theft → Tornado Cash → USDT0 → Tron OTC**](https://github.com/OpSecSpider/Case-BSC-Theft-Tornado-USDT0-Tron)<br>October 2026 | BSC · Ethereum · Tron | Bridge links proven from calldata, Tornado Cash note-set match, exact allocation of 1,000,000 USDT OTC tranches |
+| [**Bybit $1.46B hack: 13,059 ETH → 351.83 BTC via THORChain**](https://github.com/OpSecSpider/Case-Bybit-Hack-THORChain-ETH-BTC)<br>February 2025 | Ethereum · THORChain · Bitcoin | 212 laundering wallets clustered by one shared dust address, every swap proven from THORChain records, 96.8 % linked back to FBI-listed addresses |
 
 <!-- Guide -->
 <h3 align="center">My Guide</h3>
