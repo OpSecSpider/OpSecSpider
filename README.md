@@ -28,7 +28,7 @@
     <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
     <td>
       <img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="56" alt="Chainalysis" title="Chainalysis" />
-      <img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="56" alt="TRM Labs" title="TRM Labs" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/trmlabs.png?size=112"><img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="56" alt="TRM Labs" title="TRM Labs" /></picture>
       <img src="https://github.com/user-attachments/assets/91fd7746-70be-4ac9-9e72-12350ca349e9" height="56" alt="Arkham" title="Arkham" />
       <img src="https://www.google.com/s2/favicons?domain=elliptic.co&sz=128" height="56" alt="Elliptic" title="Elliptic" />
       <img src="https://www.google.com/s2/favicons?domain=crystalintelligence.com&sz=128" height="56" alt="Crystal" title="Crystal Intelligence" />
@@ -41,9 +41,9 @@
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="48" alt="Explorers"><br><b>Explorers</b></td>
     <td>
-      <img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="56" alt="Etherscan" title="Etherscan" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://etherscan.io/images/brandassets/etherscan-logo-light.svg"><img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="56" alt="Etherscan" title="Etherscan" /></picture>
       <img src="https://github.com/user-attachments/assets/205fd73f-5db6-43f9-be99-90fc1828c98e" height="56" alt="Tronscan" title="Tronscan" />
-      <img src="https://github.com/user-attachments/assets/ca93564a-a46d-4e7c-9cb8-dbb48cdbaca0" height="56" alt="BscScan" title="BscScan" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpSecSpider/OpSecSpider/main/assets/bscscan-logo-dark.png"><img src="https://github.com/user-attachments/assets/ca93564a-a46d-4e7c-9cb8-dbb48cdbaca0" height="56" alt="BscScan" title="BscScan" /></picture>
       <img src="https://www.google.com/s2/favicons?domain=mempool.space&sz=128" height="56" alt="mempool.space" title="mempool.space" />
       <img src="https://www.google.com/s2/favicons?domain=blockchair.com&sz=128" height="56" alt="Blockchair" title="Blockchair" />
       <img src="https://www.google.com/s2/favicons?domain=solscan.io&sz=128" height="56" alt="Solscan" title="Solscan" />
