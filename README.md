@@ -9,7 +9,7 @@
 <p align="center"><img src="https://github.com/user-attachments/assets/f133dfd6-f869-4804-a500-0cec6836dc3b" width="700" alt="Eye"/></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=ROBOT&duration=2500&size=20&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+Skills+and+Tools" alt="Skills and Tools">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+ls+.%2Fskills-and-tools" alt="root@opsecspider:~# ls ./skills-and-tools">
 </p>
 
 <!-- Skills and Tools -->
