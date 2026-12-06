@@ -49,6 +49,7 @@
       <img src="https://www.google.com/s2/favicons?domain=solscan.io&sz=128" height="56" alt="Solscan" title="Solscan" />
       <img src="https://www.google.com/s2/favicons?domain=oklink.com&sz=128" height="56" alt="OKLink" title="OKLink" />
       <img src="https://www.google.com/s2/favicons?domain=debank.com&sz=128" height="56" alt="DeBank" title="DeBank" />
+      <img src="https://github.com/blockscout.png?size=112" height="56" alt="Blockscout" title="Blockscout" />
     </td>
   </tr>
   <tr>
@@ -80,6 +81,8 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="56" alt="Python" title="Python" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="56" alt="JavaScript" title="JavaScript" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="56" alt="SQLite" title="SQLite" />
+      <img src="https://cdn.simpleicons.org/neo4j/018BFF" height="56" alt="Neo4j" title="Neo4j" />
+      <img src="https://github.com/paradigmxyz.png?size=112" height="56" alt="cryo (Paradigm)" title="cryo (Paradigm)" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="56" alt="Bash" title="Bash" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="56" alt="Postman" title="Postman" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="56" alt="Docker" title="Docker" />
