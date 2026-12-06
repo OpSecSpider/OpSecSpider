@@ -13,9 +13,9 @@
 </p>
 
 <!-- Skills and Tools -->
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
     <td>
       <img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="56" alt="Chainalysis" title="Chainalysis" />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/trmlabs.png?size=112"><img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="56" alt="TRM Labs" title="TRM Labs" /></picture>
@@ -29,7 +29,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="48" alt="Explorers"><br><b>Explorers</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="48" alt="Explorers"><br><b>Explorers</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://etherscan.io/images/brandassets/etherscan-logo-light.svg"><img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="56" alt="Etherscan" title="Etherscan" /></picture>
       <img src="https://github.com/user-attachments/assets/205fd73f-5db6-43f9-be99-90fc1828c98e" height="56" alt="Tronscan" title="Tronscan" />
@@ -43,7 +43,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spider.png" width="48" alt="OSINT"><br><b>OSINT</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spider.png" width="48" alt="OSINT"><br><b>OSINT</b></td>
     <td>
       <img src="https://github.com/user-attachments/assets/0b4dbdd0-d2b6-4275-9b99-84af7f3ed600" height="56" alt="Recon" title="Recon" />
       <img src="https://github.com/user-attachments/assets/4d44caef-0d10-430a-8d95-3b539b058dc4" height="56" alt="Holehe" title="Holehe" />
@@ -55,7 +55,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="48" alt="Audit"><br><b>Audit</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="48" alt="Audit"><br><b>Audit</b></td>
     <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="56" alt="Solidity" title="Solidity" />
       <img src="https://github.com/foundry-rs.png?size=112" height="56" alt="Foundry" title="Foundry" />
@@ -66,7 +66,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="48" alt="Code"><br><b>Code</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="48" alt="Code"><br><b>Code</b></td>
     <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="56" alt="Python" title="Python" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="56" alt="JavaScript" title="JavaScript" />
@@ -88,9 +88,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications">
 </p>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
+    <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
     <td>
       <code>CCAI</code> <a href="https://academy.chainalysis.com/student/award/5exmp72JuLhDoKQX6odxRHno">Chainalysis Certified Advanced Investigator</a><br>
       <code>CCI</code> <a href="https://academy.chainalysis.com/student/award/hMHg1nuMTBUohpw1P79FKBoP">Chainalysis Certified Investigator</a><br>
@@ -102,7 +102,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="48" alt="Security"><br><b>Security</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" width="48" alt="Security"><br><b>Security</b></td>
     <td>
       <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" height="72" alt="Cisco Ethical Hacker" title="Cisco Ethical Hacker"></a>
       <a href="https://www.coursera.org/account/accomplishments/specialization/TG575MAY9GCP"><img src="https://cdn.simpleicons.org/google" height="56" alt="Google Cybersecurity" title="Google Cybersecurity Professional Certificate"></a><br>
@@ -111,7 +111,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="48" alt="AI"><br><b>AI &amp; automation</b></td>
+    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="48" alt="AI"><br><b>AI &amp; automation</b></td>
     <td>
       <details>
         <summary>Claude Academy · 4 courses</summary>
@@ -127,7 +127,9 @@
 <p align="center"><img src="https://github.com/user-attachments/assets/4f660c7b-af9f-4646-9392-42ddeacdc537" width="1000" alt="matrix-rain-gif"/></p>
 
 <!-- Projects -->
-## 🕸️ Projects
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+ls+.%2Fprojects" alt="root@opsecspider:~# ls ./projects">
+</p>
 
 ### [ChainRecon](https://github.com/OpSecSpider/ChainRecon)
 
@@ -146,7 +148,9 @@ Self-hosted blockchain tracing & attribution tool with a web graph UI.
 </p>
 
 <!-- Guide -->
-## 📚 My Guide
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fguide.md" alt="root@opsecspider:~# cat ./guide.md">
+</p>
 
 ### [Blockchain | OSINT Investigation Resources](https://github.com/OpSecSpider/Blockchain-OSINT-Investigation-Resources)
 
