@@ -1,6 +1,3 @@
-<!-- Welcome -->
-<h2 align="center">01001000 01101001</h2>
-
 <!-- Intro -->
 ```
 root@opsecspider:~# trace funds --cross-chain
@@ -10,7 +7,7 @@ root@opsecspider:~# ./explore web3-security
 root@opsecspider:~# blockchain doesn't forget_
 ```
 
-### `root@opsecspider:~# ls ./skills-and-tools`
+## Skills and Tools
 
 <!-- Skills and Tools -->
 <table align="center">
@@ -82,7 +79,7 @@ root@opsecspider:~# blockchain doesn't forget_
     </td>
   </tr>
   <tr>
-    <td colspan="2"><h3><code>root@opsecspider:~# cat ./certifications</code></h3></td>
+    <td colspan="2"><h3>Certifications</h3></td>
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
@@ -120,7 +117,7 @@ root@opsecspider:~# blockchain doesn't forget_
 </table>
 
 <!-- Projects -->
-### `root@opsecspider:~# ls ./my-projects`
+## My Projects
 
 ### [ChainRecon](https://github.com/OpSecSpider/ChainRecon)
 
@@ -139,7 +136,7 @@ A self-hosted blockchain tracing & attribution tool with a web graph UI — buil
 </p>
 
 <!-- Guide -->
-### `root@opsecspider:~# cat ./my-guide.md`
+## My Guide
 
 ### [Blockchain | OSINT Investigation Resources](https://github.com/OpSecSpider/Blockchain-OSINT-Investigation-Resources)
 
