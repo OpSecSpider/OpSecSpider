@@ -67,16 +67,11 @@
     <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="48" alt="Audit"><br><b>Audit</b></td>
     <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="56" alt="Solidity" title="Solidity" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vyper/vyper-original.svg" height="56" alt="Vyper" title="Vyper" />
       <img src="https://github.com/foundry-rs.png?size=112" height="56" alt="Foundry" title="Foundry" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hardhat/hardhat-original.svg" height="56" alt="Hardhat" title="Hardhat" />
-      <img src="https://github.com/OpenZeppelin.png?size=112" height="56" alt="OpenZeppelin" title="OpenZeppelin" />
+      <img src="https://github.com/OpenZeppelin.png?size=112" height="56" alt="OpenZeppelin Contracts / Ethernaut" title="OpenZeppelin Contracts / Ethernaut" />
       <img src="https://github.com/crytic.png?size=112" height="56" alt="Slither / Echidna (Crytic)" title="Slither / Echidna (Crytic)" />
       <img src="https://github.com/trailofbits.png?size=112" height="56" alt="Trail of Bits" title="Trail of Bits" />
-      <img src="https://github.com/Cyfrin.png?size=112" height="56" alt="Aderyn (Cyfrin)" title="Aderyn (Cyfrin)" />
-      <img src="https://github.com/Certora.png?size=112" height="56" alt="Certora" title="Certora" />
-      <img src="https://github.com/semgrep.png?size=112" height="56" alt="Semgrep" title="Semgrep" />
-      <img src="https://github.com/Tenderly.png?size=112" height="56" alt="Tenderly" title="Tenderly" />
+      <img src="https://github.com/SunWeb3Sec.png?size=112" height="56" alt="DeFiHackLabs" title="DeFiHackLabs" />
     </td>
   </tr>
   <tr>
