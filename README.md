@@ -1,13 +1,7 @@
 <!-- Intro -->
-<p align="center">
-  Tracing funds across chains<br>
-  Demixing CoinJoin &amp; Tornado Cash flows<br>
-  OSINT &amp; OPSEC<br>
-  Exploring Web3 security<br>
-  <i>Blockchain doesn't forget.</i>
-</p>
+<h2 align="center">Blockchain investigations | OSINT &amp; OPSEC | Exploring Web3 security</h2>
 
-## Skills and Tools
+<h2 align="center">Skills and Tools</h2>
 
 <!-- Skills and Tools -->
 <table align="center">
@@ -79,7 +73,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2"><h3>Certifications</h3></td>
+    <td colspan="2" align="center"><h3>Certifications</h3></td>
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
@@ -117,7 +111,7 @@
 </table>
 
 <!-- Projects -->
-## My Projects
+<h2 align="center">My Projects</h2>
 
 ### [ChainRecon](https://github.com/OpSecSpider/ChainRecon)
 
@@ -136,7 +130,7 @@ A self-hosted blockchain tracing & attribution tool with a web graph UI — buil
 </p>
 
 <!-- Guide -->
-## My Guide
+<h2 align="center">My Guide</h2>
 
 ### [Blockchain | OSINT Investigation Resources](https://github.com/OpSecSpider/Blockchain-OSINT-Investigation-Resources)
 
