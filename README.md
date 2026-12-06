@@ -129,6 +129,15 @@ A self-hosted blockchain tracing & attribution tool with a web graph UI — buil
   </a>
 </p>
 
+<!-- Cases -->
+<h3 align="center">Cases</h3>
+
+Investigations I traced with ChainRecon. One repository per case: a full report, screenshots and every transaction hash.
+
+| Case | Chains | What it shows |
+|---|---|---|
+| [**$2.84M BSC theft → Tornado Cash → USDT0 → Tron OTC**](https://github.com/OpSecSpider/Case-BSC-Theft-Tornado-USDT0-Tron)<br>October 2026 | BSC · Ethereum · Tron | Bridge links proven from calldata, Tornado Cash note-set match, exact allocation of 1,000,000 USDT OTC tranches |
+
 <!-- Guide -->
 <h3 align="center">My Guide</h3>
 
