@@ -8,16 +8,6 @@
 
 <p align="center"><img src="https://github.com/user-attachments/assets/f133dfd6-f869-4804-a500-0cec6836dc3b" width="700" alt="Eye"/></p>
 
-<!-- Description -->
-```diff
-👁️ Blockchain doesn't forget. Neither do I.
-🕷️ Dark wallet crawling
-🧠 OSINT recon
-🔗 Cross-chain: bridges, swaps, mixers
-⚠️ Breaking anonymized flows
-⛓️ Code is public. Behavior isn't.
-```
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=ROBOT&duration=2500&size=20&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+Skills+and+Tools" alt="Skills and Tools">
 </p>
