@@ -1,7 +1,7 @@
 <!-- Intro -->
 <h2 align="center">Blockchain investigations | OSINT &amp; OPSEC | Exploring Web3 security</h2>
 
-<h2 align="center">Skills and Tools</h2>
+<h3 align="center">Skills and Tools</h3>
 
 <!-- Skills and Tools -->
 <table align="center">
@@ -111,7 +111,7 @@
 </table>
 
 <!-- Projects -->
-<h2 align="center">My Projects</h2>
+<h3 align="center">My Projects</h3>
 
 ### [ChainRecon](https://github.com/OpSecSpider/ChainRecon)
 
@@ -130,7 +130,7 @@ A self-hosted blockchain tracing & attribution tool with a web graph UI — buil
 </p>
 
 <!-- Guide -->
-<h2 align="center">My Guide</h2>
+<h3 align="center">My Guide</h3>
 
 ### [Blockchain | OSINT Investigation Resources](https://github.com/OpSecSpider/Blockchain-OSINT-Investigation-Resources)
 
