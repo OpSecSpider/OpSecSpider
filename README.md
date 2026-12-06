@@ -25,7 +25,7 @@
 <!-- Skills and Tools -->
 <table align="center">
   <tr>
-    <td align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="44" alt="Skills gif"><br><b>Investigation</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
     <td>
       <img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="56" alt="Chainalysis" title="Chainalysis" />
       <img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="56" alt="TRM Labs" title="TRM Labs" />
@@ -39,7 +39,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="44" alt="Explorers gif"><br><b>Explorers</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="48" alt="Explorers"><br><b>Explorers</b></td>
     <td>
       <img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="56" alt="Etherscan" title="Etherscan" />
       <img src="https://github.com/user-attachments/assets/205fd73f-5db6-43f9-be99-90fc1828c98e" height="56" alt="Tronscan" title="Tronscan" />
@@ -52,7 +52,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="44" alt="OSINT gif"><br><b>OSINT</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spider.png" width="48" alt="OSINT"><br><b>OSINT</b></td>
     <td>
       <img src="https://github.com/user-attachments/assets/0b4dbdd0-d2b6-4275-9b99-84af7f3ed600" height="56" alt="Recon" title="Recon" />
       <img src="https://github.com/user-attachments/assets/4d44caef-0d10-430a-8d95-3b539b058dc4" height="56" alt="Holehe" title="Holehe" />
@@ -64,7 +64,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="44" alt="Code gif"><br><b>Code</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="48" alt="Code"><br><b>Code</b></td>
     <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="56" alt="Python" title="Python" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="56" alt="JavaScript" title="JavaScript" />
