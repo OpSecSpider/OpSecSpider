@@ -1,11 +1,11 @@
 <!-- Intro -->
-```
-root@opsecspider:~# trace funds --cross-chain
-root@opsecspider:~# demix --coinjoin --tornado
-root@opsecspider:~# osint && opsec
-root@opsecspider:~# ./explore web3-security
-root@opsecspider:~# blockchain doesn't forget_
-```
+<p align="center">
+  Tracing funds across chains<br>
+  Demixing CoinJoin &amp; Tornado Cash flows<br>
+  OSINT &amp; OPSEC<br>
+  Exploring Web3 security<br>
+  <i>Blockchain doesn't forget.</i>
+</p>
 
 ## Skills and Tools
 
