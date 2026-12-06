@@ -83,6 +83,47 @@
   </tr>
 </table>
 
+<!-- Certifications -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&size=18&color=39FF14&background=000000&center=false&vCenter=true&width=620&lines=root%40opsecspider%3A~%23+cat+.%2Fcertifications" alt="root@opsecspider:~# cat ./certifications">
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
+    <td>
+      <code>CCAI</code> Chainalysis Certified Advanced Investigator<br>
+      <code>CCI</code> Chainalysis Certified Investigator<br>
+      <code>CISC</code> Chainalysis Investigations Specialist Certification<br>
+      <code>CEIC</code> Chainalysis Ethereum Investigations Certification<br>
+      <code>CCCA</code> Chainalysis Certified Compliance Analyst<br>
+      <code>CDAF</code> Chainalysis Digital Assets Fundamentals<br>
+      <code>CFF</code> Chainalysis Frontline Fundamentals
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="48" alt="Security"><br><b>Security</b></td>
+    <td>
+      <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" height="72" alt="Cisco Ethical Hacker" title="Cisco Ethical Hacker"></a>
+      <a href="https://www.coursera.org/account/accomplishments/specialization/TG575MAY9GCP"><img src="https://cdn.simpleicons.org/google" height="56" alt="Google Cybersecurity" title="Google Cybersecurity Professional Certificate"></a><br>
+      <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url">Cisco Ethical Hacker</a> ·
+      <a href="https://www.coursera.org/account/accomplishments/specialization/TG575MAY9GCP">Google Cybersecurity Professional Certificate</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="48" alt="AI"><br><b>AI &amp; automation</b></td>
+    <td>
+      <details>
+        <summary>Claude Academy · 4 courses</summary>
+        <a href="https://academy.claude.com/verify/5023be43f865f79ce32a4b53a9fa028d">Building with the Claude API</a><br>
+        <a href="https://academy.claude.com/verify/76c9c6a6e69949cfb31cbe43d8451982">Claude Code in Action</a><br>
+        <a href="https://academy.claude.com/verify/ac5ca456b4ff06601b53516801bf4654">Model Context Protocol: Advanced Topics</a><br>
+        <a href="https://academy.claude.com/verify/8020ded1095db277dce7c95b04625b8e">Introduction to Agent Skills</a>
+      </details>
+    </td>
+  </tr>
+</table>
+
 <p align="center"><img src="https://github.com/user-attachments/assets/4f660c7b-af9f-4646-9392-42ddeacdc537" width="1000" alt="matrix-rain-gif"/></p>
 
 <!-- Projects -->
