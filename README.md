@@ -92,13 +92,13 @@
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
     <td>
-      <code>CCAI</code> Chainalysis Certified Advanced Investigator<br>
-      <code>CCI</code> Chainalysis Certified Investigator<br>
-      <code>CISC</code> Chainalysis Investigations Specialist Certification<br>
-      <code>CEIC</code> Chainalysis Ethereum Investigations Certification<br>
-      <code>CCCA</code> Chainalysis Certified Compliance Analyst<br>
-      <code>CDAF</code> Chainalysis Digital Assets Fundamentals<br>
-      <code>CFF</code> Chainalysis Frontline Fundamentals
+      <code>CCAI</code> <a href="https://academy.chainalysis.com/student/award/5exmp72JuLhDoKQX6odxRHno">Chainalysis Certified Advanced Investigator</a><br>
+      <code>CCI</code> <a href="https://academy.chainalysis.com/student/award/hMHg1nuMTBUohpw1P79FKBoP">Chainalysis Certified Investigator</a><br>
+      <code>CISC</code> <a href="https://academy.chainalysis.com/student/award/JDD5GXbK4CR2w4qM2hhAiZZJ">Chainalysis Investigations Specialist Certification</a><br>
+      <code>CEIC</code> <a href="https://academy.chainalysis.com/student/award/SpcDC8W1Brz9WVHPpt8AxYMi">Chainalysis Ethereum Investigations Certification</a><br>
+      <code>CCCA</code> <a href="https://academy.chainalysis.com/student/award/oyoGe2zsa1x9iLdKHmChe518">Chainalysis Certified Compliance Analyst</a><br>
+      <code>CDAF</code> <a href="https://academy.chainalysis.com/student/award/MwkZwbXng52WVaCWjYtccfGr">Chainalysis Digital Assets Fundamentals</a><br>
+      <code>CFF</code> <a href="https://academy.chainalysis.com/student/award/4R5u6kqqq2JU7fnCiyyZ31fM">Chainalysis Frontline Fundamentals</a>
     </td>
   </tr>
   <tr>
