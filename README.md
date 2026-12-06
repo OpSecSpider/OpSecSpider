@@ -90,8 +90,8 @@
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" width="48" alt="Security"><br><b>Security</b></td>
     <td>
-      <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" height="62" alt="Cisco Ethical Hacker" title="Cisco Ethical Hacker"></a>
-      <a href="https://www.coursera.org/account/accomplishments/specialization/TG575MAY9GCP"><img src="https://cdn.simpleicons.org/google" height="48" alt="Google Cybersecurity" title="Google Cybersecurity Professional Certificate"></a><br>
+      <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" height="52" alt="Cisco Ethical Hacker" title="Cisco Ethical Hacker"></a>
+      <a href="https://www.coursera.org/account/accomplishments/specialization/TG575MAY9GCP"><img src="https://cdn.simpleicons.org/google" height="40" alt="Google Cybersecurity" title="Google Cybersecurity Professional Certificate"></a><br>
       <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url">Cisco Ethical Hacker</a> ·
       <a href="https://www.coursera.org/account/accomplishments/specialization/TG575MAY9GCP">Google Cybersecurity Professional Certificate</a>
     </td>
