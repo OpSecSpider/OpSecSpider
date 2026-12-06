@@ -21,8 +21,8 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/trmlabs.png?size=112"><img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="56" alt="TRM Labs" title="TRM Labs" /></picture>
       <img src="https://github.com/user-attachments/assets/91fd7746-70be-4ac9-9e72-12350ca349e9" height="56" alt="Arkham" title="Arkham" />
       <img src="https://www.google.com/s2/favicons?domain=elliptic.co&sz=128" height="56" alt="Elliptic" title="Elliptic" />
-      <img src="https://www.google.com/s2/favicons?domain=crystalintelligence.com&sz=128" height="56" alt="Crystal" title="Crystal Intelligence" />
-      <img src="https://www.google.com/s2/favicons?domain=breadcrumbs.app&sz=128" height="56" alt="Breadcrumbs" title="Breadcrumbs" />
+      <img src="https://crystalintelligence.com/rohirov/2026/06/round.svg" height="56" alt="Crystal" title="Crystal Intelligence" />
+      <img src="https://github.com/breadcrumbsapp.png?size=112" height="56" alt="Breadcrumbs" title="Breadcrumbs" />
       <img src="https://www.google.com/s2/favicons?domain=metasleuth.io&sz=128" height="56" alt="MetaSleuth" title="MetaSleuth" />
       <img src="https://www.google.com/s2/favicons?domain=nansen.ai&sz=128" height="56" alt="Nansen" title="Nansen" />
       <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="56" alt="Dune" title="Dune" />
