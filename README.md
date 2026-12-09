@@ -1,5 +1,5 @@
 <!-- Intro -->
-<h2 align="center">Blockchain investigations | OSINT &amp; OPSEC | Exploring Web3 security</h2>
+<h2 align="center">Web3 security</h2>
 
 <h3 align="center">Skills and Tools</h3>
 
