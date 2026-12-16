@@ -1,5 +1,5 @@
 <!-- Intro -->
-<h2 align="center">Web3 security specialist</h2>
+<h2 align="center">Blockchain Investigator | Web3 Security & OSINT </h2>
 
 <h3 align="center">Skills and Tools</h3>
 
