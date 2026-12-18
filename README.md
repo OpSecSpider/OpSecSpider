@@ -4,7 +4,7 @@
 <h3 align="center">Skills and Tools</h3>
 
 <!-- Skills and Tools -->
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
     <td>
