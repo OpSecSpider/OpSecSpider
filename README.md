@@ -4,10 +4,10 @@
 <h3 align="center">Skills and Tools</h3>
 
 <!-- Skills and Tools -->
-<table align="center" width="100%">
+<table align="center">
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Detective.png" width="48" alt="Skills"><br><b>Investigation</b></td>
-    <td>
+    <td width="620">
       <img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis" title="Chainalysis" />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/trmlabs.png?size=112"><img src="https://github.com/user-attachments/assets/82eb0d35-dabb-49cd-ada9-23f27352cf5c" height="48" alt="TRM Labs" title="TRM Labs" /></picture>
       <img src="https://github.com/user-attachments/assets/91fd7746-70be-4ac9-9e72-12350ca349e9" height="48" alt="Arkham" title="Arkham" />
@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spider.png" width="48" alt="OSINT"><br><b>OSINT</b></td>
-    <td>
+    <td width="620">
       <img src="https://github.com/user-attachments/assets/0b4dbdd0-d2b6-4275-9b99-84af7f3ed600" height="48" alt="Recon" title="Recon" />
       <img src="https://github.com/user-attachments/assets/4d44caef-0d10-430a-8d95-3b539b058dc4" height="48" alt="Holehe" title="Holehe" />
       <img src="https://github.com/user-attachments/assets/39675b2b-d211-433b-b738-bcb5f3079c72" height="48" alt="SpiderFoot" title="SpiderFoot" />
@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="48" alt="Audit"><br><b>Audit</b></td>
-    <td>
+    <td width="620">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="48" alt="Solidity" title="Solidity" />
       <img src="https://github.com/foundry-rs.png?size=112" height="48" alt="Foundry" title="Foundry" />
       <img src="https://github.com/OpenZeppelin.png?size=112" height="48" alt="OpenZeppelin Contracts / Ethernaut" title="OpenZeppelin Contracts / Ethernaut" />
@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="48" alt="Code"><br><b>Code</b></td>
-    <td>
+    <td width="620">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python" title="Python" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript" title="JavaScript" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="48" alt="SQLite" title="SQLite" />
@@ -63,7 +63,7 @@
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://github.com/user-attachments/assets/aebf9b05-7bee-436a-b216-e2ec5366c711" height="48" alt="Chainalysis"><br><b>Chainalysis</b></td>
-    <td>
+    <td width="620">
       <code>CCAI</code> <a href="https://academy.chainalysis.com/student/award/5exmp72JuLhDoKQX6odxRHno">Chainalysis Certified Advanced Investigator</a><br>
       <code>CCI</code> <a href="https://academy.chainalysis.com/student/award/hMHg1nuMTBUohpw1P79FKBoP">Chainalysis Certified Investigator</a><br>
       <code>CISC</code> <a href="https://academy.chainalysis.com/student/award/JDD5GXbK4CR2w4qM2hhAiZZJ">Chainalysis Investigations Specialist Certification</a><br>
@@ -75,7 +75,7 @@
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" width="48" alt="Security"><br><b>Security</b></td>
-    <td>
+    <td width="620">
       <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" height="52" alt="Cisco Ethical Hacker" title="Cisco Ethical Hacker"></a>
       <a href="https://www.credly.com/badges/598a270b-eaf7-4d4f-b236-593a3e61d016/public_url"><img src="https://images.credly.com/size/340x340/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png" height="52" alt="Google Cybersecurity Professional Certificate" title="Google Cybersecurity Professional Certificate"></a><br>
       <a href="https://www.credly.com/badges/92656f7b-bbbc-4387-9eaa-01bd8f24234d/public_url">Cisco Ethical Hacker</a> ·
@@ -84,7 +84,7 @@
   </tr>
   <tr>
     <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="48" alt="AI"><br><b>AI &amp; automation</b></td>
-    <td>
+    <td width="620">
       <details>
         <summary>Claude Academy · 4 courses</summary>
         <a href="https://academy.claude.com/verify/5023be43f865f79ce32a4b53a9fa028d">Building with the Claude API</a><br>
