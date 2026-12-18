@@ -16,8 +16,7 @@
       <img src="https://github.com/breadcrumbsapp.png?size=112" height="48" alt="Breadcrumbs" title="Breadcrumbs" />
       <img src="https://www.google.com/s2/favicons?domain=metasleuth.io&sz=128" height="48" alt="MetaSleuth" title="MetaSleuth" />
       <img src="https://www.google.com/s2/favicons?domain=nansen.ai&sz=128" height="48" alt="Nansen" title="Nansen" />
-      <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="48" alt="Dune" title="Dune" /><br>
-      <b>Chains:</b> EVM (Ethereum · BSC · L2s) · Tron · Bitcoin / UTXO · XRP · cross-chain swaps &amp; bridges (THORChain, MAYAChain, Chainflip, Axelar)
+      <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="48" alt="Dune" title="Dune" />
     </td>
   </tr>
   <tr>
