@@ -16,21 +16,8 @@
       <img src="https://github.com/breadcrumbsapp.png?size=112" height="48" alt="Breadcrumbs" title="Breadcrumbs" />
       <img src="https://www.google.com/s2/favicons?domain=metasleuth.io&sz=128" height="48" alt="MetaSleuth" title="MetaSleuth" />
       <img src="https://www.google.com/s2/favicons?domain=nansen.ai&sz=128" height="48" alt="Nansen" title="Nansen" />
-      <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="48" alt="Dune" title="Dune" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="48" alt="Explorers"><br><b>Explorers</b></td>
-    <td>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://etherscan.io/images/brandassets/etherscan-logo-light.svg"><img src="https://etherscan.io/images/brandassets/etherscan-logo.svg" height="48" alt="Etherscan" title="Etherscan" /></picture>
-      <img src="https://github.com/user-attachments/assets/205fd73f-5db6-43f9-be99-90fc1828c98e" height="48" alt="Tronscan" title="Tronscan" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpSecSpider/OpSecSpider/main/assets/bscscan-logo-dark.png"><img src="https://github.com/user-attachments/assets/ca93564a-a46d-4e7c-9cb8-dbb48cdbaca0" height="48" alt="BscScan" title="BscScan" /></picture>
-      <img src="https://www.google.com/s2/favicons?domain=mempool.space&sz=128" height="48" alt="mempool.space" title="mempool.space" />
-      <img src="https://www.google.com/s2/favicons?domain=blockchair.com&sz=128" height="48" alt="Blockchair" title="Blockchair" />
-      <img src="https://www.google.com/s2/favicons?domain=solscan.io&sz=128" height="48" alt="Solscan" title="Solscan" />
-      <img src="https://www.google.com/s2/favicons?domain=oklink.com&sz=128" height="48" alt="OKLink" title="OKLink" />
-      <img src="https://www.google.com/s2/favicons?domain=debank.com&sz=128" height="48" alt="DeBank" title="DeBank" />
-      <img src="https://github.com/blockscout.png?size=112" height="48" alt="Blockscout" title="Blockscout" />
+      <img src="https://github.com/user-attachments/assets/8e66c0ca-586f-4e44-9049-cc5f7fa7250a" height="48" alt="Dune" title="Dune" /><br>
+      <b>Chains:</b> EVM (Ethereum · BSC · L2s) · Tron · Bitcoin / UTXO · XRP · cross-chain swaps &amp; bridges (THORChain, MAYAChain, Chainflip, Axelar)
     </td>
   </tr>
   <tr>
